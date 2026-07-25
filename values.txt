@@ -1,0 +1,20 @@
+Parameter	Healthy Range	Risky Range
+Temperature	24°C – 30°C	Above 35°C
+Humidity	50% – 70%	Above 80%
+CO2	300 – 800 ppm	Above 1500 ppm
+Ammonia	0 – 15 ppm	Above 25 ppm
+Light Intensity	200 – 500 lux	Too low or too high
+Ventilation Rate	60 – 100%	Below 40%
+Water Intake	Normal daily consumption	Sudden decrease
+Feed Intake	Normal daily consumption	Sudden decrease
+
+
+
+
+## medium Risk
+if any one follow this then it say medium risk
+temp > 30
+humidity > 70
+co2 > 800
+ammonia > 15
+vent < 60

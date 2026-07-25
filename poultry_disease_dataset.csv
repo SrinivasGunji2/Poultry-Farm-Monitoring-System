@@ -1,0 +1,15 @@
+Watery_Eyes,Facial_Swelling,Sneezing,Coughing,Nasal_Discharge,Eye_Swelling,Twisted_Neck,Leg_Pain,Lameness,Paralysis,Diarrhea,Bloody_Diarrhea,Green_Diarrhea,Reduced_Activity,Reduced_Feed_Intake,Reduced_Water_Intake,Weight_Loss,Fever,Open_Mouth_Breathing,Respiratory_Distress,Drop_in_Egg_Production,Skin_Lesions,White_Spots_On_Comb,Bird_Age,Disease
+1,1,1,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,30,Coryza
+1,1,1,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,35,Coryza
+0,0,0,0,0,0,1,1,1,1,0,0,1,1,1,1,1,1,0,0,1,0,0,40,Newcastle
+0,0,0,0,0,0,1,1,1,1,0,0,1,1,1,1,1,1,0,0,1,0,0,45,Newcastle
+0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,1,0,0,0,0,0,0,25,Coccidiosis
+0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,1,0,0,0,0,0,0,28,Coccidiosis
+1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,1,1,0,0,20,Bronchitis
+1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,1,1,0,0,22,Bronchitis
+0,1,0,1,0,1,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,18,Avian_Influenza
+0,1,0,1,0,1,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,21,Avian_Influenza
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,35,Fowl_Pox
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,40,Fowl_Pox
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,30,Healthy
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,Healthy

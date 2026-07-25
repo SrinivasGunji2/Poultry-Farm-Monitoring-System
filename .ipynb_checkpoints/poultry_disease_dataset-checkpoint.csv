@@ -1,0 +1,11 @@
+Watery_Eyes,Facial_Swelling,Sneezing,Coughing,Twisted_Neck,Leg_Pain,Diarrhea,Bloody_Diarrhea,Reduced_Activity,Reduced_Feed_Intake,Fever,Eye_Swelling,Nasal_Discharge,Bird_Age,Disease
+1,1,1,0,0,0,0,0,1,1,0,0,1,30,Coryza
+1,1,1,0,0,0,0,0,0,1,0,0,1,35,Coryza
+0,0,1,1,0,0,0,0,1,0,1,0,0,25,Bronchitis
+0,0,0,1,1,1,0,0,1,1,1,0,0,40,Newcastle
+0,0,0,0,0,0,1,1,1,1,0,0,0,28,Coccidiosis
+0,0,1,1,0,0,0,0,0,0,1,1,0,20,Avian_Influenza
+0,0,0,0,0,0,0,0,0,0,0,0,0,15,Healthy
+0,0,0,0,0,0,0,0,0,0,0,0,0,18,Healthy
+1,1,1,1,0,0,0,0,1,1,1,1,1,22,Avian_Influenza
+0,0,0,0,0,0,0,0,0,0,0,0,0,30,Healthy
